@@ -4,8 +4,9 @@ export function Navbar() {
   const menu_nav = [
     { id: 1, name: "Home", link: "#home" },
     { id: 2, name: "About Us", link: "#about-us" },
-    { id: 3, name: "Progress", link: "#progress" },
-    { id: 4, name: "Contact", link: "#footer" },
+    { id: 3, name: "Catalog", link: "#catalog" },
+    { id: 4, name: "Progress", link: "#progress" },
+    { id: 5, name: "Contact", link: "#footer" },
   ];
 
   return (
